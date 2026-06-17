@@ -2,6 +2,7 @@ body {
   background-color: #ffec65;
   overflow-x: hidden;
   max-width: 100%;
+  padding-top: 5rem;
 }
 
 html {
@@ -9,12 +10,12 @@ html {
   max-width: 100%;
 }
 
-navbar { 
+.navbar { 
   background-color: #EEECE6;
 }
 
 .navbar-toggler {
-border: transparent;
+  border: transparent;
 }
 
 .offcanvas-header, .offcanvas-body{
@@ -29,9 +30,13 @@ hr {
 .hero-image {
   height: 90vh;
   background-image: url('https://images.ctfassets.net/b0r3koqsndsk/6KELK87xRDsVMwxYzoQiwT/cdbdce84ca3359a780f49082ee6f5b5a/pdp-5ozbrothbird-description-2.png?w=1024&fl=progressive');
+  width: 100%;
+  min-height: 60vh;
+  max-height: 100vh;
   background-size: cover;
-  background-position: center;
+  background-position: center center;
   background-repeat: no-repeat;
+  background-attachment: scroll;
   image-rendering: -webkit-optimize-contrast;
   image-rendering: crisp-edges;
 }
@@ -166,8 +171,9 @@ p {
 
   /* --- Hero --- */
   .hero-image {
-    height: 75vh;
-    background-position: center top;
+    height: 60vh;
+    min-height: 320px;
+    background-position: center center;
   }
 
   /* --- Heading --- */
@@ -282,3 +288,38 @@ p {
 }
  /* MOBILE MEDIA QUERY */
  /* WRITE YOUR CODE BELOW THIS LINE */
+
+@media (max-width: 767px) {
+  .hero-image {
+    height: 30vh;
+    min-height: 260px;
+    background-position: center;
+  }
+
+  h1 {
+    font-size: clamp(1rem, 8vw, 3rem);
+    margin: 1.25rem 1rem;
+    text-align: center;
+  }
+  #main {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+  .row>* {
+    width: 150%;
+    max-width: 150%;
+    margin-bottom: 1.5rem;
+  }
+  #Why-Smalls img, #How_it_works img, #say_hello img {
+    width: 50%;
+    border-radius: 10px;
+    height: auto;
+  }
+  .btn:hover {
+    background-color: #ffec65;
+    color: #333;
+    position: center;
+  }
+}
+
+ 
