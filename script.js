@@ -9,16 +9,30 @@ let eventName = "CodeFest";
 let speakerName = "Dr. Kim";
 let roomNumber = 204;
 let attendeeName = "Jazz";
+////
+let eventName = "Tech Summit";
+let attendeeName = "Jordan";
+let speakerName = "Dr. Lee";
+let roomNumber = 204;
 
 console.log(eventName);
 console.log(speakerName);
 console.log(roomNumber);
 console.log(attendeeName);
+////
+console.log(eventName);
+console.log(attendeeName);
+console.log(speakerName);
+console.log(roomNumber);
 
 // ── Challenge 2: Personalized Greetings ─────────────────────
 
 console.log("Welcome " + attendeeName + " to " + eventName + "!");
 console.log("Your session is in Room " + roomNumber + ".");
+////
+console.log("Welcome " + attendeeName + " to " + eventName);
+console.log(attendeeName + " will be in Room " + roomNumber);
+console.log("Today's speaker is " + speakerName);
 
 // ── Challenge 3: Build Functions ────────────────────────────
 
@@ -39,6 +53,8 @@ displaySessionInfo();
 alert("Welcome to " + eventName + "!");
 alert("Your session with " + speakerName + " is in Room " + roomNumber + ".");
 alert("Enjoy the conference, " + attendeeName + "!");
+////
+alert("Welcome to " + eventName + "!");
 
 // ── Challenge 5: Attendee Counter ───────────────────────────
 
@@ -52,6 +68,11 @@ attendeeCount++;
 console.log("Attendees checked in: " + attendeeCount);
 
 attendeeCount++;
+console.log("Attendees checked in: " + attendeeCount);
+////
+let attendeeCount = 0;
+
+attendeeCount = attendeeCount + 1;
 console.log("Attendees checked in: " + attendeeCount);
 
 // ── 🚀 Level Up 1: Additional Functions ─────────────────────
@@ -113,3 +134,18 @@ console.table({
   Room: roomNumber,
   Capacity: attendeeCount,
 });
+
+////
+
+function attendeeGreeting() {
+  console.log(attendeeName + " just checked in!");
+}
+
+function showEventInfo() {
+  console.log("Event: " + eventName);
+  console.log("Speaker: " + speakerName);
+  console.log("Room: " + roomNumber);
+}
+
+attendeeGreeting();
+showEventInfo();
